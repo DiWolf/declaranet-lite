@@ -1,0 +1,45 @@
+# Excluir artefactos de build y directorios innecesarios del build context Docker
+# Esto reduce drásticamente el tamaño del contexto enviado al daemon Docker
+# cuando el context es "." (raíz del proyecto)
+
+# Git
+.git
+.gitignore
+
+# Maven targets (cada servicio tiene su propio target/)
+*/target
+**/target
+
+# Node.js / Angular frontend (tiene su propio Dockerfile con COPY)
+*/node_modules
+**/node_modules
+dnetfront/node_modules
+dnetfront/dist
+omext/omextfront/node_modules
+oper/operfront/node_modules
+csp/servidorespublicosfront/node_modules
+provedorIdentidad/ip-front/node_modules
+
+# Logs y temporales
+logs/
+debugs/
+*.log
+.env
+
+# Scripts de desarrollo local
+deploy.sh
+check_db_errors.sh
+kongbug.sh
+prueba.sh
+
+# Documentación
+*.md
+Readme.md
+
+# Librerias binarias pre-compiladas (JARs locales, no necesarios en build context)
+librerias/com
+!librerias/com/lowagie
+
+# Archivos de herramientas de migración
+herramientas/
+scripts-bd/

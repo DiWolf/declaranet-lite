@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  settings-ci.xml — used in Docker build stages (Stages 1 & 2)
+  Purpose: redirect the legacy HTTP SFP-REPO to Maven Central (HTTPS) so that
+  Maven 3.8.1+ does not block the pom.xml repository declaration.
+  Custom artifacts (ConfiguracionBasica, Utils-Validador-SFP, SFP-AppiExtension,
+  UtilsCatalogo) are installed into /root/.m2/repository in Stage 1 and copied
+  to Stage 2; Maven finds them in the local repo before checking any remote.
+-->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.2.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.2.0
+                              https://maven.apache.org/xsd/settings-1.2.0.xsd">
+  <mirrors>
+    <!-- Redirect the legacy HTTP SFP-REPO to Maven Central (HTTPS).
+         Custom artifacts live in the local repo (installed in Stage 1),
+         so Maven resolves them before hitting this mirror. -->
+    <mirror>
+      <id>sfp-repo-https-redirect</id>
+      <mirrorOf>SFP-REPO</mirrorOf>
+      <name>Redirect SFP-REPO HTTP to Maven Central HTTPS</name>
+      <url>https://repo.maven.apache.org/maven2</url>
+    </mirror>
+  </mirrors>
+</settings>

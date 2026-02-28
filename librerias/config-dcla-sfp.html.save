@@ -1,0 +1,37 @@
+{
+"HOSTNAME": "144.126.142.74",
+"API_BASE": "http://144.126.142.74:5120/declaranet",
+"API_ENTES": "http://144.126.142.74:5120/entes",
+"API_CONSULTAR_ENTES": "http://144.126.142.74:5120/declaranet/consultar-ente",
+"API_RENOVAR": "http://144.126.142.74:5120/renovarToken",
+"ID_CLIENTE": "1",
+"SECRET_KEY": "KLDSJLRASFIUERKJHIOD",
+"ID_CLIENTE_SIGN": "",
+"SECRET_KEY_SIGN": "",
+"API_IDP": "http://144.126.142.74:4000/assets/plugin/DnetTool.js",
+"API_SIGN": "PRODUCTION",
+"API_IDP_AUTH": "http://144.126.142.74:5120/identidad/login",
+"IDP_HOSTNAME": "144.126.142.74",
+"IDP_API_REGISTER": "http://144.126.142.74:5120/identidad/registro",
+"API_KONG": "http://144.126.142.74:5120",
+"LOGGER": false
+
+}{
+"HOSTNAME": "201.116.27.90",
+"API_BASE": "kong-gateway.lazaro-cardenas.gob.mx/declaranet",
+"API_ENTES": "kong-gateway.lazaro-cardenas.gob.mx/entes",
+"API_CONSULTAR_ENTES": "kong-gateway.lazaro-cardenas.gob.mx/declaranet/consultar-ente",
+"API_RENOVAR": "kong-gateway.lazaro-cardenas.gob.mx/renovarToken",
+"ID_CLIENTE": "1",
+"SECRET_KEY": "KLDSJLRASFIUERKJHIOD",
+"ID_CLIENTE_SIGN": "",
+"SECRET_KEY_SIGN": "",
+"API_IDP": "identidad.lazaro-cardenas.gob.mx/assets/plugin/DnetTool.js",
+"API_SIGN": "PRODUCTION",
+"API_IDP_AUTH": "kong-gateway.lazaro-cardenas.gob.mx/identidad/login",
+"IDP_HOSTNAME": "201.116.27.90",
+"IDP_API_REGISTER": "kong-gateway.lazaro-cardenas.gob.mx/identidad/registro",
+"API_KONG": "kong-gateway.lazaro-cardenas.gob.mx",
+"LOGGER": false
+
+}

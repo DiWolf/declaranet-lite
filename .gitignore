@@ -1,0 +1,50 @@
+# ─── Credenciales y configuración sensible ───────────────────────────────────
+.env
+.env.*
+*.env
+docker-compose.yml.local
+
+# Excepciones explícitas (deben estar después de las reglas de ignore)
+!.env.example
+
+# ─── Logs y depuración ────────────────────────────────────────────────────────
+logs/
+debugs/
+*.log
+
+# ─── Librerías propietarias / JARs locales ───────────────────────────────────
+librerias/oracle/
+librerias/com/
+librerias/sfp-appiextension/
+librerias/Utils-Validador-SFP/
+librerias/UtilsCatalogo/
+librerias/configuracionbasica/
+
+# ─── Artefactos de compilación Java ──────────────────────────────────────────
+**/*.jar
+**/target/
+**/.classpath
+**/.project
+**/.settings/
+**/*.class
+
+# ─── Artefactos de compilación Angular / Node ────────────────────────────────
+**/node_modules/
+**/dist/
+**/.angular/
+
+# ─── Scripts de diagnóstico / pruebas ────────────────────────────────────────
+prueba.sh
+kongbug.sh
+check_db_errors.sh
+
+# ─── Tokens y secretos temporales ────────────────────────────────────────────
+# tokens/ era demasiado amplio — excluye el microservicio generadortokenkong
+# tokens/
+
+# ─── IDEs ─────────────────────────────────────────────────────────────────────
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
